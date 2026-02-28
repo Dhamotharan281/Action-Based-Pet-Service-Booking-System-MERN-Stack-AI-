@@ -1,0 +1,14 @@
+{
+  "name": "pawcare-pet-healthcare",
+  "version": "1.0.0",
+  "description": "Sign Language Based Pet Healthcare Booking System",
+  "scripts": {
+    "start:backend": "cd backend && npm run dev",
+    "start:frontend": "cd frontend && npm start",
+    "start:ai": "cd ai-service && python app.py",
+    "install:backend": "cd backend && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "install:all": "npm run install:backend && npm run install:frontend",
+    "seed": "cd backend && node seed.js"
+  }
+}
